@@ -8,7 +8,7 @@ Single source of truth for product boundaries, architectural decisions (ADRs), U
 
 | Path | Description | Russian Mirror |
 | :--- | :--- | :--- |
-| [`PRD.md`](PRD.md) | Product Requirements Document, Non-Goals Matrix, `FR-01`..`FR-11`, NFRs & MVP Acceptance Criteria | [ru/PRD.md](ru\PRD.md) |
+| [`PRD.md`](PRD.md) | Product Requirements Document, Non-Goals Matrix, `FR-01`..`FR-11`, NFRs & MVP Acceptance Criteria | [ru/PRD.md](ru/PRD.md) |
 | `adr/` | Architecture Decision Records (`001-deployment.md` .. `004-hitl-policy.md`) | `ru/adr/` |
 | `threat-model.md` | STRIDE threat model for BYOK keys, sandboxing, and HITL tool policies | `ru/threat-model.md` |
 | `contracts/` | Shared machine-readable schemas (WebSocket/SSE event protocol, runtime adapter interfaces) | *(language-agnostic)* |
