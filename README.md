@@ -2,13 +2,13 @@
 
 Single source of truth for product boundaries, architectural decisions (ADRs), UML 2.x diagrams, threat modeling, and shared event contracts for **codename-orbit** — a standalone, Local-first Desktop agent command center (analogous to Antigravity App, not an IDE) built on the **Antigravity SDK** and strict **BYOK**.
 
-> **Roadmap & Progress:** Tracked across all repositories in [codename-orbit Projects](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Forgs%2Fcodename-orbit%2Fprojects).
+> **Roadmap & Progress:** Tracked across all repositories in [codename-orbit Projects](https://github.com/orgs/codename-orbit/projects).
 
 ## Repository Map
 
 | Path | Description | Russian Mirror |
 | :--- | :--- | :--- |
-| [`PRD.md`](PRD.md) | Product Requirements Document, Non-Goals Matrix, `FR-01`..`FR-11`, NFRs & MVP Acceptance Criteria | [ru/PRD.md](https://www.google.com/search?q=ru%2FPRD.md) |
+| [`PRD.md`](PRD.md) | Product Requirements Document, Non-Goals Matrix, `FR-01`..`FR-11`, NFRs & MVP Acceptance Criteria | [ru/PRD.md](ru\PRD.md) |
 | `adr/` | Architecture Decision Records (`001-deployment.md` .. `004-hitl-policy.md`) | `ru/adr/` |
 | `threat-model.md` | STRIDE threat model for BYOK keys, sandboxing, and HITL tool policies | `ru/threat-model.md` |
 | `contracts/` | Shared machine-readable schemas (WebSocket/SSE event protocol, runtime adapter interfaces) | *(language-agnostic)* |
@@ -22,4 +22,4 @@ Single source of truth for product boundaries, architectural decisions (ADRs), U
 
 ## License
 
-Licensed under the **Apache License 2.0**. See [LICENSE](https://www.google.com/search?q=LICENSE) and [NOTICE](https://www.google.com/search?q=NOTICE) for details.
+Licensed under the **Apache License 2.0**. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for details.
